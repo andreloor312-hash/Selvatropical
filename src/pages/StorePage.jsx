@@ -63,7 +63,7 @@ import { LABORATORIES, CATEGORIES } from '../config/catalog';
 import Reveal from '../components/Reveal';
 import heroImg from '../assets/hero.png';
 
-const WHATSAPP_NUMBER = '593980892245';
+const WHATSAPP_NUMBER = '593997873405';
 const WHATSAPP_GREETING = encodeURIComponent(
   'Hola *Selva Tropical*, quisiera información sobre sus productos naturales.'
 );
