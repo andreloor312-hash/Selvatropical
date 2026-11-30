@@ -91,7 +91,7 @@ export default function AuthModal() {
           {isRegister && (
             <TextInput
               label="Nombre completo"
-              placeholder="Ej. Andrea Loor"
+              placeholder="Ej. Andres Loor"
               value={name}
               onChange={(e) => setName(e.target.value)}
               required

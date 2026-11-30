@@ -1,3 +1,5 @@
+export const INSTAGRAM_URL = 'https://www.instagram.com/medicinanatural1.2/';
+
 export const LABORATORIES = [
   'LABMAC',
   'HERBALMAX',
@@ -7,6 +9,11 @@ export const LABORATORIES = [
   'OMNILIFE',
   'NUTRIFIT',
   'SUN VITAMINS',
+  'LA MILENARIA',
+  'NATURES WORLD',
+  'AMERICAN NATURAL',
+  'MANATURE',
+  'PHYTOCHEMIE',
 ];
 
 export const CATEGORIES = [
@@ -17,4 +24,8 @@ export const CATEGORIES = [
   'Energía y Rendimiento',
   'Control de Peso',
   'Cuidado Natural',
+  'Memoria y Concentración',
+  'Salud Osea y articular',
+  'Bienestar Femenino',
+  'Bienestar Prostático',
 ];

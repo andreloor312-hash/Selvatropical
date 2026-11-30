@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Container, Group, Button, Text, Badge, Box, ActionIcon, Tooltip } from '@mantine/core';
 import { useWindowScroll } from '@mantine/hooks';
 import {
+  IconBrandInstagram,
   IconLogout,
   IconShieldLock,
   IconShoppingBag,
@@ -11,6 +12,7 @@ import {
 } from '@tabler/icons-react';
 import { useAuthStore } from '../store/useAuthStore';
 import { useCartStore } from '../store/useCartStore';
+import { INSTAGRAM_URL } from '../config/catalog';
 import BrandLogo from './BrandLogo';
 
 function scrollTo(id) {
@@ -96,6 +98,22 @@ export default function Navbar() {
                   Admin
                 </Badge>
               )}
+
+              <Tooltip label="Instagram" withArrow>
+                <ActionIcon
+                  size="lg"
+                  radius="xl"
+                  variant="light"
+                  color="teal"
+                  component="a"
+                  href={INSTAGRAM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visitar Instagram"
+                >
+                  <IconBrandInstagram size={18} />
+                </ActionIcon>
+              </Tooltip>
 
               <Tooltip label="Mi pedido" withArrow>
                 <ActionIcon

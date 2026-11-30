@@ -48,6 +48,16 @@ const ADMIN_EMAIL = 'andreloor312@gmail.com';
 
 Ese usuario puede crear, editar, ocultar y eliminar productos.
 
+### Almacenamiento de imágenes
+
+Las imágenes que se suben desde el formulario de productos se guardan en Firebase Storage bajo `products/`. Para habilitarlo:
+
+1. Ve a **Firebase Console → Storage → Rules**.
+2. Pega el contenido de `storage.rules` de este repositorio y publica las reglas.
+3. Las fotos quedan de lectura pública; solo el correo administrador puede subirlas o borrarlas, con límite de 3 MB y solo archivos de imagen.
+
+También puedes mantener el campo “URL de imagen” para usar fotos externas sin subirlas.
+
 ## Despliegue en Cloudflare Pages
 
 El proyecto ya incluye:
@@ -93,6 +103,7 @@ src/
   store/             Zustand: auth, productos, carrito
   styles/            Animaciones y microinteracciones
   index.css          Estilos globales
+storage.rules      Reglas de Firebase Storage para imágenes de productos
 public/
   _redirects         Fallback SPA para Cloudflare Pages
   _headers           Caché y cabeceras

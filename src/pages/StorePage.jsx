@@ -562,7 +562,14 @@ export default function StorePage() {
                         >
                           <Card.Section>
                             <Box className="product-media" h={190} pos="relative">
-                              <Image src={product.image} h={190} alt={product.name} fit="cover" />
+                              <Image
+                                src={product.image}
+                                h={190}
+                                w="100%"
+                                p="xs"
+                                alt={product.name}
+                                fit="contain"
+                              />
 
                               <Badge
                                 color="dark"
@@ -853,8 +860,9 @@ export default function StorePage() {
                                     w={44}
                                     h={44}
                                     radius="md"
-                                    fit="cover"
+                                    fit="contain"
                                     alt={item.name}
+                                    style={{ background: '#f3f7f2' }}
                                   />
                                   <Box style={{ minWidth: 0 }}>
                                     <Text size="xs" fw={800} truncate>
@@ -1255,9 +1263,12 @@ export default function StorePage() {
             <Image
               src={detailProduct.image}
               height={230}
+              w="100%"
+              p="md"
               radius="lg"
               alt={detailProduct.name}
-              fit="cover"
+              fit="contain"
+              style={{ background: '#f3f7f2' }}
             />
 
             <Group gap="xs">
