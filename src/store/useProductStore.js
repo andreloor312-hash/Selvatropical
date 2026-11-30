@@ -16,16 +16,28 @@ import { db } from '../config/firebase';
 export const useProductStore = create((set) => ({
   products: [],
   loading: true,
+  error: '',
 
   subscribeToProducts: () => {
     const q = query(collection(db, 'products'), orderBy('createdAt', 'desc'));
-    return onSnapshot(q, (snapshot) => {
-      const items = snapshot.docs.map((d) => ({
-        id: d.id,
-        ...d.data(),
-      }));
-      set({ products: items, loading: false });
-    });
+    return onSnapshot(
+      q,
+      (snapshot) => {
+        const items = snapshot.docs.map((d) => ({
+          id: d.id,
+          ...d.data(),
+        }));
+        set({ products: items, loading: false, error: '' });
+      },
+      (error) => {
+        console.error('Error al cargar productos:', error);
+        set({
+          products: [],
+          loading: false,
+          error: error?.message || 'No se pudo cargar el catálogo.',
+        });
+      }
+    );
   },
 
   addProduct: async (productData) => {

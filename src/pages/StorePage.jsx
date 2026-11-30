@@ -81,7 +81,8 @@ function scrollTo(id) {
 
 export default function StorePage() {
   const { user, isAdmin, openAuthModal } = useAuthStore();
-  const { products, loading, deleteProduct, decrementStockAfterOrder } = useProductStore();
+  const { products, loading, error: productError, deleteProduct, decrementStockAfterOrder } =
+    useProductStore();
   const { cart, addToCart, removeFromCart, clearCart } = useCartStore();
 
   const [labFilter, setLabFilter] = useState('Todos');
@@ -506,6 +507,17 @@ export default function StorePage() {
         <Grid gutter={{ base: 'lg', md: 'xl' }}>
           {/* Catálogo */}
           <Grid.Col span={{ base: 12, md: 8 }}>
+            {productError && (
+              <Alert
+                icon={<IconAlertCircle size={16} />}
+                color="red"
+                title="No se pudo cargar el catálogo"
+                mb="md"
+                radius="lg"
+              >
+                <Text size="xs">{productError}</Text>
+              </Alert>
+            )}
             {loading ? (
               <Center py={80}>
                 <Stack align="center" gap="sm">
