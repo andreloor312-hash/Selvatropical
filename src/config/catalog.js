@@ -1,4 +1,4 @@
-export const INSTAGRAM_URL = 'https://www.instagram.com/medicinanatural1.2/';
+export const INSTAGRAM_URL = 'https://www.instagram.com/productos_natu_selva_tropical?utm_source=qr&gwpx=dGc2MG85bHhkZHc1';
 
 export const LABORATORIES = [
   'LABMAC',
