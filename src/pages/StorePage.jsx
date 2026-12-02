@@ -1146,7 +1146,7 @@ export default function StorePage() {
                   size="sm"
                   style={{ display: 'flex', alignItems: 'center', gap: 8 }}
                 >
-                  <IconBrandWhatsapp size={15} color="#8ce99a" /> +593 98 089 2245
+                  <IconBrandWhatsapp size={15} color="#8ce99a" /> +{WHATSAPP_NUMBER}
                 </Anchor>
                 <Anchor
                   href={GMAIL_COMPOSE_URL}
