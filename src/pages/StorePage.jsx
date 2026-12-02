@@ -68,7 +68,7 @@ const WHATSAPP_GREETING = encodeURIComponent(
   'Hola *Selva Tropical*, quisiera información sobre sus productos naturales.'
 );
 
-const CONTACT_EMAIL = 'todoesnatural1.2@gmail.com';
+const CONTACT_EMAIL = 'pn.medicinanatural@gmail.com';
 const EMAIL_SUBJECT = 'Hola Selva Tropical';
 const EMAIL_BODY = 'Hola Selva Tropical,\n\nQuisiera información sobre sus productos naturales.';
 const GMAIL_COMPOSE_URL = `https://mail.google.com/mail/?view=cm&fs=1&to=${CONTACT_EMAIL}&su=${encodeURIComponent(

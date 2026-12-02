@@ -3,6 +3,7 @@ import { Container, Group, Button, Text, Badge, Box, ActionIcon, Tooltip } from 
 import { useWindowScroll } from '@mantine/hooks';
 import {
   IconBrandInstagram,
+  IconBrandTiktok,
   IconLogout,
   IconShieldLock,
   IconShoppingBag,
@@ -12,7 +13,7 @@ import {
 } from '@tabler/icons-react';
 import { useAuthStore } from '../store/useAuthStore';
 import { useCartStore } from '../store/useCartStore';
-import { INSTAGRAM_URL } from '../config/catalog';
+import { INSTAGRAM_URL, TIKTOK_URL } from '../config/catalog';
 import BrandLogo from './BrandLogo';
 
 function scrollTo(id) {
@@ -112,6 +113,22 @@ export default function Navbar() {
                   aria-label="Visitar Instagram"
                 >
                   <IconBrandInstagram size={18} />
+                </ActionIcon>
+              </Tooltip>
+
+              <Tooltip label="TikTok" withArrow>
+                <ActionIcon
+                  size="lg"
+                  radius="xl"
+                  variant="light"
+                  color="teal"
+                  component="a"
+                  href={TIKTOK_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Visitar TikTok"
+                >
+                  <IconBrandTiktok size={18} />
                 </ActionIcon>
               </Tooltip>
 

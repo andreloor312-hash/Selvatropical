@@ -1,5 +1,8 @@
 export const INSTAGRAM_URL = 'https://www.instagram.com/productos_natu_selva_tropical?utm_source=qr&gwpx=dGc2MG85bHhkZHc1';
 
+// TODO: reemplazar @TU_USUARIO por el usuario real de TikTok
+export const TIKTOK_URL = 'https://www.tiktok.com/@medicinanatural1.2';
+
 export const LABORATORIES = [
   'LABMAC',
   'HERBALMAX',
